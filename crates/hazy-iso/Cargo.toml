@@ -1,0 +1,11 @@
+[package]
+name = "hazy-iso"
+description = "Domain-neutral isometric projection, procedural conveyor belt router, non-overlapping floor placer, RenderScene IR, and Excalidraw v2 exporter."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
