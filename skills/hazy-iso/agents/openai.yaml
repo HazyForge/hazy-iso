@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hazy Iso"
+  short_description: "Build and verify isometric scenes, live views and replays"
+  default_prompt: "Use $hazy-iso to adapt an isometric view to this project's data and verify what users can see and inspect."

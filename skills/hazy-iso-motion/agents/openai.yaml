@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hazy Iso Motion"
+  short_description: "Script and capture isometric walkthroughs and replays"
+  default_prompt: "Use $hazy-iso-motion to storyboard a walkthrough of this scene and verify the framing at each transition."
